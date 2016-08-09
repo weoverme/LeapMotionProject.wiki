@@ -1,4 +1,3 @@
-# Setting up the Development Environment with Eclipse  
 This page is to ensure that the developer will always start off with the same development environment. However, this is only based on my experience in using Eclipse Luna (personal preference) on Windows 10 (64-bit). 
 
 1. Download Eclipse, extract contents and place in location of your preference.
